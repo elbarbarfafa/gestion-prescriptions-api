@@ -1,0 +1,11 @@
+fr.dawan.projetlibre
+fr.dawan.projetlibre.config
+fr.dawan.projetlibre.controllers
+fr.dawan.projetlibre.dtos
+fr.dawan.projetlibre.entities
+fr.dawan.projetlibre.exceptions
+fr.dawan.projetlibre.integration
+fr.dawan.projetlibre.mappers
+fr.dawan.projetlibre.repositories
+fr.dawan.projetlibre.services
+fr.dawan.projetlibre.storage

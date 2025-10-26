@@ -1,0 +1,22 @@
+{"properties": [
+  {
+    "name": "jwt.public.key",
+    "type": "java.lang.String",
+    "description": "The public key used to verify JWT tokens."
+  },
+  {
+    "name": "jwt.private.key",
+    "type": "java.lang.String",
+    "description": "The private key user to sign JWT tokens."
+  },
+  {
+    "name": "jwt.expiration",
+    "type": "java.lang.String",
+    "description": "The expiration time in seconds for JWT tokens."
+  },
+  {
+    "name": "storage.location",
+    "type": "java.lang.String",
+    "description": "The file system location where files will be stored."
+  }
+]}

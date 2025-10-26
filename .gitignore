@@ -1,0 +1,118 @@
+HELP.md
+target/
+.mvn
+!**/src/main/**/target/
+!**/src/test/**/target/
+storage-repo/
+.env
+.env.*
+application.properties
+application-*.yml
+application-*.yaml
+application-*.properties
+
+### Resources directory ###
+src/main/resources/application.properties
+src/main/resources/application.yml
+src/main/resources/application.yaml
+src/main/resources/application-*.properties
+src/main/resources/application-*.yml
+src/main/resources/application-*.yaml
+src/main/resources/**/*.properties
+src/main/resources/**/*.yml
+src/main/resources/**/*.yaml
+src/main/resources/**/*.xml
+src/main/resources/**/*.sql
+src/main/resources/static/**
+src/main/resources/templates/**
+src/main/resources/data/**
+src/main/resources/db/**
+src/main/resources/*.jks
+src/main/resources/*.p12
+src/main/resources/*.key
+src/main/resources/*.key.pub
+src/main/resources/*.pem
+src/main/resources/*.crt
+src/main/resources/import.sql
+src/main/resources/logback-spring.xml
+src/main/resources/app.key.pub
+
+# Optionnel : ignorer tout sauf les exemples
+# src/main/resources/*
+# !src/main/resources/*.example
+# !src/main/resources/*.template
+# !src/main/resources/banner.txt
+
+/docker-compose.override.yml
+compose.yaml
+/.docker/
+*.pid
+*.log
+*.tmp
+*.swp
+bin/
+out/
+tmp/
+spring.log
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+*.zip
+*.tar.gz
+*.rar
+*.class
+*.jar
+*.war
+*.ear
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### Eclipse ###
+.metadata/
+.recommenders/
+.apt_generated_test/
+.cache-main
+.scala_dependencies
+.worksheet
+*.launch
+RemoteSystemsTempFiles/
+Servers/
+
+### IntelliJ IDEA ###
+.idea/
+*.iml
+*.ipr
+*.iws
+
+### VSCode ###
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### Windows ###
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+### Linux ###
+*~
+.directory
